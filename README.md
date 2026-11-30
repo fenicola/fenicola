@@ -27,21 +27,23 @@ I work mostly on empirical asset pricing and portfolio construction: factor mode
 - None of the five ARK ETFs shows alpha beyond what luck explains once factor exposures are controlled for; about 80% of their monthly returns are explained by four factors.
 - GameStop's 2021 episode is a clear bubble (GSADF 3.79 vs a 1.32 critical value); Nokia shows no explosive dynamics at all.
 
+### Built with AI, from idea to working app
+
+Two apps I made starting from an idea, without knowing the languages they are written in (mainly JavaScript). AI coding agents wrote the code. I decided what to build, the data and the rules, and directed the work one revision after another.
+
+| App | What it does | Details |
+|---|---|---|
+| [**Avolyx Fitness**](https://github.com/fenicola/avolyx-fitness) | Food, training and weight diary for the phone | Works offline, syncs with a cloud database, receives data from Apple Health. Showcase: the code is private |
+| [**AI Usage Monitor**](https://github.com/fenicola/ai-usage-monitor) | Real-time dashboard for Claude and ChatGPT limits, resets and tokens | Runs locally with no dependencies, native Mac window. Open source (MIT) |
+
+<sub>AI tools also assisted parts of the code in some of the other projects.</sub>
+
 ### Other work
 
 - [CAPM & luck distribution](https://github.com/fenicola/capm-and-luck-distribution): Security Market Line on STOXX 600 and Fama-French (2010) bootstrap on 300 NASDAQ stocks
 - [STOXX 600 factor portfolio](https://github.com/fenicola/stoxx600-factor-portfolio): double sort on beta and momentum, tangency portfolios
 - [Growth & structural change](https://github.com/fenicola/growth-and-structural-change) and [intertemporal choice](https://github.com/fenicola/macroeconomics-structural-change): computational macroeconomics in MATLAB
 - [Italian CPI simulation](https://github.com/fenicola/italy-cpi-simulation): how ISTAT's NIC basket compares to a real household budget
-
-### Side projects
-
-Personal apps. I decide features, data and rules; AI coding agents wrote most of the code.
-
-- [Avolyx Fitness](https://github.com/fenicola/avolyx-fitness): food, training and weight diary that also works offline (showcase, source code is private)
-- [AI Usage Monitor](https://github.com/fenicola/ai-usage-monitor): local dashboard for Claude and ChatGPT usage, limits and resets
-
-<sub>AI tools also assisted parts of the code in some of the projects above.</sub>
 
 ### Tools
 
