@@ -8,7 +8,7 @@
 
 <br/>
 
-I work mostly on empirical asset pricing and portfolio construction: factor models, separating skill from luck in returns, dimensionality reduction on asset universes, and credit risk. Every project below starts from a question, uses public data, and keeps a strict in-sample / out-of-sample split.
+I work mostly on empirical asset pricing and portfolio construction: factor models, separating skill from luck in returns, dimensionality reduction on asset universes, and credit risk. Each featured project starts from a question.
 
 ---
 
@@ -34,13 +34,22 @@ I work mostly on empirical asset pricing and portfolio construction: factor mode
 - [Growth & structural change](https://github.com/fenicola/growth-and-structural-change) and [intertemporal choice](https://github.com/fenicola/macroeconomics-structural-change): computational macroeconomics in MATLAB
 - [Italian CPI simulation](https://github.com/fenicola/italy-cpi-simulation): how ISTAT's NIC basket compares to a real household budget
 
+### Side projects
+
+Personal apps. I decide features, data and rules; AI coding agents wrote most of the code.
+
+- [Avolyx Fitness](https://github.com/fenicola/avolyx-fitness): food, training and weight diary that also works offline (showcase, source code is private)
+- [AI Usage Monitor](https://github.com/fenicola/ai-usage-monitor): local dashboard for Claude and ChatGPT usage, limits and resets
+
+<sub>AI tools also assisted parts of the code in some of the projects above.</sub>
+
 ### Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,matlab,sqlite,latex,vscode,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,r,matlab,latex,vscode,github&theme=dark" />
 </p>
 
-**Python** (pandas, statsmodels, scikit-learn, PyPortfolioOpt, quantstats, Streamlit) · **R** · **MATLAB** · **SQL** (SQLite) · **Excel** · **LaTeX**
+**Python** (pandas, statsmodels, scikit-learn, PyPortfolioOpt, quantstats, Streamlit) · **R** · **MATLAB** · **Excel** · **LaTeX**
 
 ### Contact
 
