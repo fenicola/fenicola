@@ -60,4 +60,4 @@ Also: [website of Mens Sana Formazione](https://www.mensanaformazione.com), rede
 
 ### Contact
 
-📫 [nicoferretti.2@gmail.com](mailto:nicoferretti.2@gmail.com)
+📫 [ferrettinicola@yahoo.com](mailto:ferrettinicola@yahoo.com)
